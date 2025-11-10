@@ -6,7 +6,7 @@ namespace Module1Task1
     {
         static void Main()
         {
-            Data data1 = new Data(FirstName: "ignat", LastName: "investor", CurrencyCode: "USD");
+            Data data1 = new Data(FirstName: "ignat", LastName: "investor", CurrencyCode: "USD ");
             Console.WriteLine("Test: 1\n" + data1.ToString());
 
             Data data2 = new Data(FirstName: "Igor", LastName: "Radin", CurrencyCode: "USDT");

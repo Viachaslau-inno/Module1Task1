@@ -8,9 +8,9 @@ namespace Module1Task1
 {
     class Data
     {
-        private string FirstName = string.Empty;
-        private string LastName = string.Empty;
-        private string CurrencyCode = string.Empty;
+        public string FirstName { get; private set; } = string.Empty;
+        public string LastName { get; private set; } = string.Empty;
+        public string CurrencyCode { get; private set; } = string.Empty;
 
         public Data (string FirstName, string LastName, string CurrencyCode)
         {
@@ -19,24 +19,9 @@ namespace Module1Task1
             this.CurrencyCode = DataValidator.ValidateCurrencyCode(CurrencyCode);
         }
 
-        public string firstName
-        {
-            get => FirstName;
-        }
-
-        public string secondName
-        {
-            get => LastName;
-        }
-
-        public string currencyCode
-        {
-            get => CurrencyCode;
-        }
-
         public override string ToString()
         {
-            return $"{{\"FirstName\": \"{FirstName}\", \"LastName\": \"{LastName}\", \"CurrencyCode\": \"{currencyCode}\"}}";
+            return $"{{\"FirstName\": \"{FirstName}\", \"LastName\": \"{LastName}\", \"CurrencyCode\": \"{CurrencyCode}\"}}";
         }
     }
 }
