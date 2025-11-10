@@ -8,7 +8,7 @@ namespace Module1Task1
         private static string validatorPattern = @"^[A-Z]{3}$";
         public static string ValidateCurrencyCode(string currencyCode)
         {
-            if (Regex.IsMatch(currencyCode.Trim(), validatorPattern))
+            if (Regex.IsMatch(currencyCode, validatorPattern))
             {
                 return currencyCode;
             }
